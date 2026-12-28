@@ -6,7 +6,7 @@
 
 ![Flutter](https://img.shields.io/badge/Flutter-3.x-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-3.13.5+-0175C2?style=flat-square&logo=dart&logoColor=white)
-![Material](https://img.shields.io/badge/Material-UI-757575?style=flat-square&logo= materialdesign&logoColor=white)
+![Material](https://img.shields.io/badge/Material-UI-757575?style=flat-square&logo=materialdesign&logoColor=white)
 ![Platform](https://img.shields.io/badge/Platforms-Android%20%7C%20iOS%20%7C%20Web%20%7C%20Desktop-833AB4?style=flat-square)
 
 [✨ Features](#-features) · [🏗️ Structure](#️-project-structure) · [🚀 Quick Start](#-quick-start) · [🧩 Implementation Notes](#-implementation-notes)
